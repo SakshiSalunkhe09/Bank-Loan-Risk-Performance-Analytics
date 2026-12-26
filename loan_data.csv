@@ -1,0 +1,11 @@
+Loan_ID,Customer_ID,Customer_Name,Gender,Age,State,Loan_Type,Loan_Amount,Interest_Rate,Loan_Term,Loan_Status,Monthly_Income,Credit_Score,Application_Date,Approval_Date,Branch_ID
+101,1001,"Rahul Sharma",Male,35,Maharashtra,"Home Loan",2500000.00,8.50,240,Approved,80000.00,750,2026-01-10,2026-01-15,1
+102,1002,"Priya Patil",Female,29,Maharashtra,"Personal Loan",450000.00,11.50,60,Approved,65000.00,720,2026-01-12,2026-01-16,2
+103,1003,"Amit Shah",Male,45,Gujarat,"Business Loan",1800000.00,9.75,84,Approved,95000.00,780,2026-01-15,2026-01-20,3
+104,1004,"Neha Joshi",Female,32,Karnataka,"Education Loan",800000.00,7.50,120,Approved,55000.00,690,2026-01-18,2026-01-25,4
+105,1005,"Rohan Mehta",Male,27,Delhi,"Vehicle Loan",650000.00,10.25,60,Rejected,42000.00,610,2026-01-20,NULL,5
+106,1006,"Sneha Kulkarni",Female,38,Maharashtra,"Home Loan",3200000.00,8.25,240,Approved,110000.00,810,2026-01-22,2026-01-27,1
+107,1007,"Vikas Verma",Male,41,"Uttar Pradesh","Personal Loan",300000.00,12.50,48,Rejected,48000.00,590,2026-01-25,NULL,5
+108,1008,"Anjali Rao",Female,26,Karnataka,"Education Loan",600000.00,7.25,120,Approved,50000.00,735,2026-01-28,2026-02-03,4
+109,1009,"Karan Singh",Male,52,Punjab,"Home Loan",2100000.00,8.75,180,Approved,125000.00,770,2026-02-01,2026-02-06,5
+110,1010,"Pooja Deshmukh",Female,34,Maharashtra,"Vehicle Loan",900000.00,9.50,72,Pending,70000.00,680,2026-02-05,NULL,2
