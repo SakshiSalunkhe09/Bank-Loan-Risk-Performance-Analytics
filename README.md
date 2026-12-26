@@ -44,3 +44,7 @@ This project focuses on analyzing bank loan data to understand loan performance,
 
 ## Objective
 To analyze loan application data and generate meaningful insights that help understand lending performance and loan approval trends.
+
+## Power BI Dashboard Preview
+
+![Bank Loan Dashboard](dashboard_bi.png)
